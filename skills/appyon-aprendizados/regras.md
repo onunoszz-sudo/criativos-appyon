@@ -52,3 +52,13 @@
 - Enviar os vídeos um por um, cada um assim que fica pronto (não esperar os quatro).
 - Vídeo aprovado: copiar a versão final para a pasta do avatar com o próximo número e registrar na
   planilha de controle (código, avatar, modelo, variável testada, descrição, status, arquivo, data, spec).
+
+## Atualizações de dez/2026
+Detalhes em `voz-e-audio.md`, `hook-e-cena.md`, `revisao.md` e `contas-e-bases.md`. Em resumo:
+- **Legenda:** borda de cima do texto nunca acima da linha de ~47% da altura (`leg_y` ≈ 0,485 com
+  avatar sentado).
+- **Música:** −11 dB (padrão do montar desde 30/11), fundo medido ~−26 LUFS.
+- **Pote:** uma trava de arame; quando possível o pote nunca aparece abrindo.
+- **Datas:** a 1ª data é o dia da postagem; data passada = avisar e esperar.
+- **Corte:** nunca antes de a palavra terminar (regra absoluta de 01/12).
+- **Pitch shift:** proibido; voz diferente = regerar com a meta de Hz da base.

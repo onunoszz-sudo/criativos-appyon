@@ -1,7 +1,7 @@
 # Moldes validados e em teste
 
 Todos: hook ASMR sem fala → flash branco → 13 ou 14 takes de fala (~1:40 no total), headline no topo
-durante o hook, legenda de 2 a 3 palavras abaixo do rosto, música −14 dB.
+durante o hook, legenda de 2 a 3 palavras abaixo do rosto, música −11 dB (desde 30/11; era −14).
 
 ## 1. Capacho → carro (campeão)
 - **Hook:** na varanda, abre o pote hermético → close de cima só com mãos, pote, capacho e chão:
