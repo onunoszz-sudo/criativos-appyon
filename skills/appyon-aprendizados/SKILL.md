@@ -1,6 +1,6 @@
 ---
 name: appyon-aprendizados
-description: Regras e moldes aprendidos na produção diária dos vídeos dos avatares da Appyon (Kyle, Mary, Zack 2, Wes, Ava, Cole 2) em nov–dez/2026 - trava de voz (Hz por avatar, ±12%), sotaque, ambiente e música (−11 dB, fundo −26 LUFS), as duas revisões antes de postar (revisar.py + robô revisor), base por conta e regra de repost, corte só depois da última palavra, datas da copy, legenda, pote hermético, tatuagens do blueprint, elemento americano no cenário, hook com cortes (sem acelerar ação), moldes validados (capacho → carro, bueiro à noite, churrasqueira + "proof the universe is listening"), copy C01 e copy nova, fluxo do Agente do Flow (aprovação, falhas, download) e conferência de take (frase exata, repetição no fim, sotaque, voz, segunda mão). Use em qualquer vídeo de avatar falando da Appyon, ao montar hook, ao gerar takes no Flow pelo Agente, ao conferir takes antes de montar, ou quando o usuário disser "faz o vídeo do bueiro", "formato da churrasqueira", "troca as datas", "confere os takes", "refaz o take".
+description: Regras e moldes aprendidos na produção diária dos vídeos dos avatares da Appyon (Kyle, Mary, Zack 2, Wes, Ava, Cole 2) em nov–dez/2026 - trava de voz (Hz por avatar, ±12%), sotaque, ambiente e música (−11 dB, fundo −26 LUFS), as duas revisões antes de postar (revisar.py + robô revisor), base por conta e regra de repost, corte só depois da última palavra, datas da copy, legenda, pote hermético, tatuagens do blueprint, elemento americano no cenário, hook com cortes (sem acelerar ação), moldes validados (capacho → carro, bueiro à noite, churrasqueira + "proof the universe is listening"), copy C01 e copy nova, fluxo do Agente do Flow e driver sem prints (aprovação por regras, falhas, grade virtual, recuperação) e conferência de take (frase exata, repetição no fim, sotaque, voz, segunda mão). Use em qualquer vídeo de avatar falando da Appyon, ao montar hook, ao gerar takes no Flow pelo Agente, ao conferir takes antes de montar, ou quando o usuário disser "faz o vídeo do bueiro", "formato da churrasqueira", "troca as datas", "confere os takes", "refaz o take".
 ---
 
 # Aprendizados da produção (Appyon, nov–dez/2026)
@@ -19,8 +19,8 @@ dúvida vai para o David.
 | `hook-e-cena.md` | ao montar hook, pote, legenda, look de celular e cenário |
 | `revisao.md` | antes de exportar: as duas revisões, o checklist e a regra de corte |
 | `contas-e-bases.md` | ao escolher conta, base, avatar, data e horário; análise de 24 h; postagem |
-| `ferramentas.md` | para usar os scripts (revisar, trocar trecho, driver do Agente, etc.) |
-| `flow-agente.md` | ao gerar imagens e takes no Flow pelo Agente |
+| `ferramentas.md` | para usar os scripts (revisar, trocar trecho, cama contínua, headline, API de revisão) e os de `ferramentas/` |
+| `flow-agente.md` | ao gerar imagens e takes no Flow pelo Agente e pelo driver (lotes, recuperação, lições) |
 | `conferencia.md` | antes de montar: frase, repetição, sotaque, voz, mão, tatuagem |
 | `estudo-de-formatos.md` | ao procurar formato novo no Instagram |
 | `prompts/` | modelos de prompt (imagem base, hook, falas em 14 blocos) |
