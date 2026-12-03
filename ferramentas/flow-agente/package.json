@@ -1,0 +1,19 @@
+{
+  "name": "flow-agente",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Driver do Agente do Google Flow: parte própria (lógica pura, executor e CLI). A camada de página e do Chrome é escrita pelo leitor.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/testes/*.test.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.63.0",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.2",
+    "typescript": "7.0.2"
+  }
+}

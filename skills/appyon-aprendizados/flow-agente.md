@@ -49,7 +49,7 @@
 ## Driver do Agente (spec 052, nov–dez/2026)
 Um driver próprio que fala com o Agente do Flow sem prints: um Chrome dedicado (porta de depuração
 própria, perfil próprio, login feito pelo dono), conectado por Playwright (`connectOverCDP`). Fork
-enxuto de um MCP de terceiros de Flow (licença ISC, crédito ao autor); fica fora deste repositório.
+enxuto do MCP de terceiros <https://github.com/GTAI-1/flow-mcp> (licença ISC, crédito ao autor). Neste repositório está só a parte que escrevemos do zero, em `ferramentas/flow-agente/` (lógica pura testada, executor, CLI e o `README.md` que explica como escrever a camada de página e do Chrome a partir do MCP original).
 Nada de script injetado na página ("atividade incomum"), nada de API interna, nenhum cookie lido.
 
 ### Comandos

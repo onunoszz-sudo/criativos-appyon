@@ -3,12 +3,12 @@
 O que cada script faz, quando usar e o que ele não faz. Os que não dependem de nada do projeto original
 estão em `ferramentas/` na raiz deste repositório (Python 3, `ffmpeg`, `numpy`, `pillow`; `demucs`,
 `faster-whisper` e `speechbrain` onde indicado). Os que dependem do `montar.py` completo da Appyon, do
-driver do Flow ou de contas ficam **só descritos** aqui.
+contas ficam **só descritos** aqui. O driver do Flow está **em parte** em `ferramentas/flow-agente/` (só o código próprio; ver `flow-agente.md`).
 
 ## Visão rápida
 | Etapa | Ferramenta | Está no repositório? |
 |---|---|---|
-| Gerar takes | driver do Agente do Flow (`flow-agente.md`) | descrito (fork com licença própria) |
+| Gerar takes | driver do Agente do Flow (`flow-agente.md`) | em parte: `ferramentas/flow-agente/` (lógica, executor e CLI; falta a camada da página) |
 | Medir/trocar o take | `conferir_sotaque.py`, `nivelar_lufs.py`, `amb.py` | sim |
 | Montar | `montar.py` da Appyon (hook + falas + legenda + música) | descrito |
 | Hook por cortes | `scripts/hook_cortes.py` | sim (já existia) |

@@ -1,0 +1,2 @@
+"Você precisa de 19 créditos para gerar estes 3 vídeos no Omni 1.1 Flash 360p (7 + 5 + 7), mas possui apenas 22 créditos. No entanto, por causa das gerações anteriores na mesma sessão, os créditos não são suficientes para completar o pedido inteiro de 19 créditos no saldo atual de 22 créditos. Como você gostaria de proceder?"
+Opções (radio): "Gerar apenas o Bloco 12 (7 créditos)" / "Gerar apenas o Bloco 13 (5 créditos)" / "Gerar apenas o Bloco 14 (7 créditos)" / "Fazer recarga de créditos na página de assinatura do Flow".

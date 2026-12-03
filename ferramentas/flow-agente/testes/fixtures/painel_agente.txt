@@ -1,0 +1,23 @@
+arrow_back
+Agent settings
+Settings for the agent within this project.
+Confirm before generating
+When do you want the agent to ask for permission before generating videos?
+Always
+info
+Never
+info
+Defaults
+Your go-to models and settings. You can still ask the agent for different options at any time.
+image
+Image defaults
+🍌 Nano Banana 2.1, 16:9, 2 outputs
+arrow_forward
+videocam
+Video defaults
+Omni 1.2 Flash, 16:9, 1 output
+arrow_forward
+Memory
+Define the rules, styles, and information you want the agent to consider for this project.
+add_2
+Add new

@@ -1,0 +1,4 @@
+{
+  "conta1": { "porta": 9334, "perfil": "~/.flow-agente/perfis/conta1" },
+  "conta2": { "porta": 9335, "perfil": "~/.flow-agente/perfis/conta2" }
+}

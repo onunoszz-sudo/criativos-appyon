@@ -1,0 +1,8 @@
+[
+  { "texto": "Would you like me to kick off these 2 video generations, costing 10 credits?", "n": 2, "total": 10, "nota": "2 x 6 s, 360p, Omni 1.1" },
+  { "texto": "Would you like me to kick off these 3 video generations, costing 17 credits?", "n": 3, "total": 17, "nota": "6 + 10 + 6 s, 360p" },
+  { "texto": "Would you like me to kick off these 4 video generations, costing 26 credits?", "n": 4, "total": 26, "nota": "10 + 8 + 8 + 10 s, 360p" },
+  { "texto": "Would you like me to kick off this 1 video generation, costing 7 credits?", "n": 1, "total": 7, "nota": "1 x 10 s, 360p" },
+  { "texto": "Generate 1 video, costing 5 credits?", "n": 1, "total": 5, "nota": "cartão compacto (sem painel lateral), 01/12: 1 x 6 s, 360p, Omni 1.1" },
+  { "texto": "Generate 3 videos, costing 17 credits?", "n": 3, "total": 17, "nota": "cartão compacto, plural (formato deduzido do singular)" }
+]

@@ -1,0 +1,26 @@
+arrow_back
+Video defaults
+Model
+radio_button_checked
+Omni 1.2 Flash
+radio_button_unchecked
+Omni 1.1 Flash
+Leaving Dec 5
+radio_button_unchecked
+Veo 3.1 - Lite
+radio_button_unchecked
+Veo 3.1 - Fast
+Leaving Dec 5
+radio_button_unchecked
+Veo 3.1 - Quality
+Leaving Dec 5
+Aspect ratio
+crop_16_9
+16:9
+crop_9_16
+9:16
+Number of outputs
+x1
+x2
+x3
+x4
