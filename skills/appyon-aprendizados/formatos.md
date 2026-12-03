@@ -29,12 +29,41 @@ durante o hook, legenda de 2 a 3 palavras abaixo do rosto, música −11 dB (des
   ambiente de quintal (passarinhos, vento, chiado da grelha). Copy em `copys.md`.
 - **Mesma copy no molde 1:** capacho → picape → falas dirigindo (spec 028).
 
+## 4. Água da lua (varanda à noite)
+- **Hook (5–6 s):** close de cima: pote de água limpa no parapeito, a lua no fundo; a mão tatuada
+  entra com o pote hermético, abre a trava (estalo alto), solta uma pitada na água (ela gira e desce) →
+  corte para o pote de água com a lua → flash.
+- **Falas:** sentado no degrau da varanda à noite, segurando o pote de água com as duas mãos; luz amarela
+  e bandeira no pilar. Copy curta de aquecimento (~43 s) ou C01.
+- **Resultado:** 11,5 mil numa segunda conta do Kyle (pulo 23,5%, 569 seguidores ganhos), mas 2,3 mil no
+  Cole, 430 no Zack 2 e 120 na segunda conta da Mary com o mesmo hook: depende da conta.
+- Variações a testar: fio contínuo de canela formando nuvem, abrir já com a lua refletida na água.
+
+## 5. Capacho de dia → picape com cascata em close baixo (Cole)
+- **Hook:** 1º quadro com o corpo inteiro agachado na porta; em ~2 s, **close baixo de uma cascata grande
+  de canela** formando um monte no chão; a mão alisa o capacho, abre a porta da picape, ele entra.
+- **Falas:** dirigindo, C01 pura. **Resultado:** 13,4 mil (pulo 21,9%), contra 552 do porta-luvas da mesma
+  conta no mesmo dia. Variação a testar: abrir direto no close da cascata (canela só embaixo do capacho).
+
+## 6. Hook do sopro na porta (H4)
+Abre o pote no plano normal → close recortado na palma recebendo o fio de canela → volta ao plano já
+soprando (~0,1 s antes da nuvem sair da mão). Usado em 02/12 como variação de pré-hook de um teste por
+conta sobre bases validadas (ver `resultados-testes.md`).
+
+## 7. Capacho → fala no Starbucks / café
+Molde que fez 175 mil num teste; uma conta que nunca passou de 1,5 mil recebeu os moldes bueiro, capacho →
+varanda, capacho → Starbucks e money wish + capacho → picape, todos do zero, como teste final.
+
 ## Cortes do hook
 `scripts/hook_cortes.py` recebe o take bruto e a lista de cortes `(início, fim, velocidade)`:
 selfie curta a 1,2x, micro-corte na trava abrindo a 1,0x, despejo a 1,0x com fade branco no fim.
 Os pontos de corte saem de uma folha de quadros a 4 fps (`ffmpeg -vf fps=4,tile=13x2`).
 
 ## O que não funcionou
+- Porta-luvas como pré-hook de teste: empata em uma conta e perde ou morre nas outras (13,8 mil contra 112 mil
+  na mesma fala); parar fora da conta que o sustenta.
+- Vela (2,4–5,1 mil), closet com gaveta e taça de vinho sem pré-hook (150–450): descartados.
+- Gancho falado pela inicial do nome ('M, A, S') fora do Kyle: 1,3–2,6 mil.
 - Dinheiro escondido (gaveta secreta, porta-luvas): 5 de 5 na base (146 a 5 mil views).
 - Ritual de fumaça com pote de barro: viralizou, mas trouxe público fora dos EUA.
 - Cartas de tarô "pick a card": formato de outro funil (soulmate) e místico demais para os avatares.

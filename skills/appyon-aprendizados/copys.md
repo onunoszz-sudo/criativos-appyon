@@ -35,3 +35,74 @@ Mistura o molde viral com frases da C01 (conversão).
 ## Duração de cada take
 Tempo de fala estimado = palavras ÷ 3,1. Até 4,2 s → take de 6 s; até 6,2 s → 8 s; acima → 10 s.
 O Flow gera no máximo 10 s: frase mais longa que ~30 palavras vira dois takes.
+
+## Copys que mais viralizaram no nicho (estudo de 27/11/2026)
+Ranking de 21 Reels dos últimos 30 dias, só manifestação com avatar de IA, transcritos por inteiro. Os
+nomes das contas ficam de fora; os números são de plays.
+
+| Copy | Plays | Observação |
+|---|---|---|
+| **São Miguel Arcanjo mandou um aviso** | 3,0 mi, 1,44 mi, 828 mil | o topo do mês; repostada trocando só a data e o pedido de comentário (222 → "I claim" → "done"); **caindo** (120 mil em 24–25/11) |
+| **Inicial do nome + 3 selos + 33 minutos** | 496 mil, 461 mil, 621 mil (em espanhol) | a mais recente e ainda subindo, em 2 contas diferentes: **média de 439 mil** nas últimas 2 semanas contra 275 mil da São Miguel |
+| **Versão curta (45–55 s) + "comment the exact time"** | 253 mil, e 2,48 mi / 342 mil de uma coach humana | a mesma promessa em 1/3 do tempo; o pedido de comentário não exige nada |
+| nossa C01 | 116 mil no mesmo período | ~70% igual à São Miguel, sem a figura de autoridade, a ameaça e o teste de stories |
+
+### São Miguel Arcanjo (blocos, ~2 min)
+1. "Keep your mouth shut. If this video showed up for you on **<dia da semana>, <data>**, don't tell anyone
+   what's about to happen."
+2. "I don't know your name or what you did, but **the universe saw your faith** and a major turnaround is
+   coming into your life."
+3. "Over the next few days, a very unusual change is happening… I see money, prosperity, and someone
+   incredibly wonderful who is about to show up unexpectedly."
+4. **Ameaça:** "But if you turn your back on this message, the blessings will turn their back on you too.
+   So take this seriously."
+5. **Autoridade:** "St. Michael the Archangel has sent a warning. A phase of victory and prosperity is
+   approaching your life. The worst is finally behind you."
+6. "I can already see the chains breaking apart. **The doors that wouldn't open for you before will
+   finally begin to open.**"
+7. "In the next seven minutes a powerful energy of abundance will surround you… send this video to
+   yourself right now."
+8. **Selos:** salvar (1º selo), duplo toque (2º selo), comentar 222.
+9. **Hora marcada:** "tomorrow at 10:10 in the morning you'll receive some incredibly good news".
+10. **Stories como teste:** "I left a quick reading in my stories that will reveal whether you're one of
+    those people. Tap my profile picture…" (mais curiosidade do que "a segunda parte do sinal").
+O que muda na C01 para chegar aqui: autoridade (o arcanjo), a ameaça de perder a bênção, a imagem das
+portas que se abrem, uma hora específica nova e o pedido para os stories virando teste.
+
+### Inicial do nome + 3 selos + 33 minutos
+1. **Abertura que filtra e prende:** "If your name starts with the letter A, J, M, K, C, E, S, L, R, T, or
+   H, be very careful." A lista cobre quase todo mundo, então quase todo mundo se sente chamado.
+2. "I don't know your name, but if this video found you before **<data>**, it's not a coincidence… final
+   warning."
+3. **Promessa exagerada:** "You're going to become so wealthy so quickly that people will start thinking
+   you're involved in something illegal."
+4. "The **1111 portal** has just opened in your life. In **33 minutes**, you will receive news…"
+5. **Três selos:** like, save e share ("activate the three magnetic seals"), depois "comment 222".
+6. **Diagnóstico + stories:** "money is coming your way, yet your frequency is still vibrating at
+   scarcity… all you need is a frequency activator. Tap my profile picture and check out my stories."
+Variante: abre com "This is your final sign… God says this is your official confirmation", seguida dos
+mesmos três selos e dos 33 minutos.
+
+### Versão curta com a hora exata (45–55 s)
+"Don't tell anyone about this video because not everyone is going to see this today… make a fist with
+your left hand and keep holding it until the end… send this video to yourself… open your hand and save
+this video, that is your first seal. Then **comment the exact time that you're seeing this**, that is
+your second seal." Variação: "**Make a money wish in the next 5 seconds** because it's going to come true.
+Ready? 5, 4, 3, 2, 1." (14 mil comentários em 51 s).
+
+### As que entraram na produção
+- **Money wish:** vira a abertura do vídeo depois do pré-hook, seguida da C01; foi o melhor gancho falado
+  nos testes (ver `resultados-testes.md`). É a base dos testes das principais.
+- **"This video will find you on <3 datas>…":** abertura alternativa com a C01 inteira depois. Sem sinal
+  consistente.
+- **Gancho São Miguel e gancho da inicial do nome** (ex.: "M, A, S…") ficaram como testes de fala só.
+- **Copy de aquecimento curta (~43 s, 6 blocos):** "This video will find you on <datas>, and if it does,
+  this is 100% meant for you" → bênção amanhã às 11:11 → "a miracle so big it will change your life" →
+  "send this video to yourself and save it" → "comment 222 to lock this energy in" → "tap my profile
+  picture and watch my stories before they disappear". O "222" chega em ~30 s.
+
+### Legenda e hashtags
+Hashtag **não distribui** esse nicho: os vídeos do topo têm de 0 a 4 hashtags e metade das contas do topo
+posta **sem legenda**; a busca pelas próprias hashtags devolve quase só conteúdo de fora do nicho. O
+alcance vem de retenção e comentários. Na legenda, o que se repete é uma frase que manda clicar na foto do
+perfil para ver a leitura. As datas da legenda seguem a regra de `contas-e-bases.md`.

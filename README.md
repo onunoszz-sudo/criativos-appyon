@@ -7,7 +7,7 @@ base de criativos ([criativos-base](https://github.com/onunoszz-sudo/criativos-b
 |---|---|
 | `appyon-producao` | manual de produção, prompts, processo de contas, referências e o perfil da conta `auraly-manifestacao` |
 | `appyon-prehook` | monta o pre-hook do carro por script (`prehook.py`), com os sons de cada ação e os níveis da referência |
-| `appyon-aprendizados` | regras aprendidas na produção (voz e sotaque por avatar, ambiente e música, as duas revisões antes de postar, base por conta, datas, legenda, pote hermético, tatuagens, look de celular, elemento americano, hook por cortes), moldes validados (capacho → carro, bueiro, churrasqueira + "proof the universe"), copys, fluxo do Agente do Flow e driver sem prints, conferência de takes e as ferramentas de revisão e edição (`ferramentas/`) |
+| `appyon-aprendizados` | regras aprendidas na produção (voz e sotaque por avatar, ambiente e música, as duas revisões antes de postar, base por conta, datas, legenda, pote hermético, tatuagens, look de celular, elemento americano, hook por cortes), moldes validados (capacho → carro, bueiro, churrasqueira + "proof the universe", água da lua, sopro na porta), copys (C01 e as virais de 11/2026), resultados dos testes de 24 h, fluxo do Agente do Flow e driver sem prints, conferência de takes e as ferramentas de revisão e edição (`ferramentas/`) |
 | da base: `pesquisa-de-referencias`, `roteiro-e-copy`, `geracao-de-video-ia`, `edicao-de-video`, `qa-de-criativo`, `entrega-de-criativo` | o ciclo do vídeo, Flow em lote, QA e entrega |
 
 ## Instalar (uma vez)

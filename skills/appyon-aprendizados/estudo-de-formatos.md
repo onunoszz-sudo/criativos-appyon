@@ -24,3 +24,21 @@
   "proof the universe" (ver `formatos.md`).
 - Afirmação curta datada em selfie noturna ("if you're seeing this, it's 100% meant for you... you're
   gonna have the best September"), 1 mi de curtidas em 20 s: candidata a teste.
+
+## Estudo de copies (27/11/2026)
+Como foi feito, para repetir: (1) busca nas hashtags do nicho, na semana e no mês; (2) grade dos Reels
+mais recentes de ~15 contas do nicho com avatar de IA; (3) busca pelas frases típicas das copies ("click
+on my profile picture", "watch my stories before they disappear", "type 222", "comment the exact time",
+"the universe chose you"); (4) o mesmo no TikTok (região EUA) para confirmar a tendência; (5) transcrição
+inteira dos 21 vídeos do topo (API do Whisper ou download + Whisper local). Resultado e roteiros em
+`copys.md`. O que mais mudou o rumo: a copy que lidera muda a cada 1–2 semanas, e **a mais recente
+(inicial do nome) superou a mais viral do mês (São Miguel)** nas últimas duas semanas. Ler a data de cada
+vídeo, não só o total. Vídeos de uma coach humana, em estúdio, servem de fonte de estrutura (selos, hora
+exata), não de formato para o avatar.
+
+## Regras do dono para estudar formatos (24/11/2026)
+- "Sempre veja vídeos no cunho de manifestação"; ≥ 1 milhão de views em **todos** os que analisar.
+- Sempre analisar formatos em que dê para encaixar os pré-hooks virais.
+- Avatares rendem mais com vídeo orgânico e menos místico (sem cartas, fumaça ou cenário de ritual).
+- A cada hipótese, mandar na hora o formato proposto + o vídeo de referência (com views), sem juntar
+  tudo para o fim.
