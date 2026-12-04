@@ -16,6 +16,9 @@
 
 ## Hook
 - Hook de várias etapas: até 8 s; os demais, até 6,5 s.
+- **Pessoa e pote à vista, com ação (04/12):** agachar → abrir o pote (estalo) → despejar → deixar o
+  pote no chão. Nunca canela caindo do nada. **Despejo de no máximo 1 a 1,5 s**, encurtado com corte.
+  Cenário novo só nesse estilo (ver `hook-e-cena.md`).
 - **Nunca acelerar ação importante** (abrir o pote, despejar, enrolar a nota): cortar o meio em 1,0x.
   Só pode acelerar deslocamento (selfie mostrando o pote, ida até a picape), no máximo 1,2x.
 - Entrada na picape: começar no primeiro quadro em que o pé sobe.

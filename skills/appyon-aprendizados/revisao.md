@@ -31,6 +31,8 @@ data. Gravidade: **R** reprova (regerar/cortar), **C** corrige na edição, **O*
 - A6 entrada no carro dinâmica, começando em movimento (C).
 - A7 hook ≤ 8 s, cortes antes de acelerar, aceleração ≤ 1,2x e nunca em ação importante (C).
 - A8 hook no modelo validado da conta (R). A10 porta-luvas com a sequência completa (R).
+- A11 pessoa e pote à vista com a sequência agachar → abrir o pote → despejar → pote no chão; nunca
+  canela caindo do nada; despejo de no máximo 1 a 1,5 s (R; despejo longo: C, cortar).
 
 **B. Áudio**
 - ASMR alto e amplificado; riser uma vez e baixo; fingersnap na transição; Interstellar entrando depois

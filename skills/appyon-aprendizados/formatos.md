@@ -60,6 +60,9 @@ selfie curta a 1,2x, micro-corte na trava abrindo a 1,0x, despejo a 1,0x com fad
 Os pontos de corte saem de uma folha de quadros a 4 fps (`ffmpeg -vf fps=4,tile=13x2`).
 
 ## O que não funcionou
+- Hook sem pessoa e sem pote, só canela caindo na terra diante de uma árvore (Cole 2): ~1,3 mil views.
+  "Não aparece um pote, não aparece nada que desperte curiosidade." Todo cenário novo parte do avatar
+  agachado abrindo o pote, despejando em 1 a 1,5 s e deixando o pote no chão (`hook-e-cena.md`).
 - Porta-luvas como pré-hook de teste: empata em uma conta e perde ou morre nas outras (13,8 mil contra 112 mil
   na mesma fala); parar fora da conta que o sustenta.
 - Vela (2,4–5,1 mil), closet com gaveta e taça de vinho sem pré-hook (150–450): descartados.

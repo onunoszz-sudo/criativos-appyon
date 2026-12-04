@@ -1,5 +1,22 @@
 # Hook, pote e cena (nov–dez/2026)
 
+## Regra do pré-hook: pessoa, pote e ação à vista (04/12/2026, vale para todo vídeo)
+Vale para testes de cenário e de formato, aquecimentos e vídeos do zero.
+1. **Avatar e pote à vista, sempre com ação.** Nunca canela caindo do nada, sem pessoa e sem pote.
+   - O que motivou: um hook do Cole 2 (~1,3 mil views) em que a canela só caía na terra, em frente a
+     uma árvore. Nas palavras do dono do projeto: "do nada começa a cair canela… não aparece um pote,
+     não aparece nada que desperte curiosidade". Sem pessoa e sem objeto, não há o que dê curiosidade.
+2. **Ações em sequência são o que prende e viraliza**, nos nossos vídeos e nos de qualquer criador:
+   **agachar → abrir o pote (estalo do fecho) → despejar rápido → deixar o pote no chão.** Essas
+   quatro ações são essenciais em todo pré-hook, e o pote fica visível até o fim.
+3. **O despejo dura no máximo 1 a 1,5 s.** Despejo longo (~5 s de canela caindo) fica monótono. Na
+   montagem, encurtar com **corte**, nunca acelerando (ver "Hook: cortar, nunca acelerar"), e manter o
+   hook inteiro com movimento.
+4. **Cenário novo pode ser testado, mas sempre nesse estilo.** Exemplo: o Cole agachado no mato ou na
+   terra, abre o pote, joga a canela e deixa o pote no chão.
+5. O pote continua sendo o hermético, com fecho de arame. O hook fica em até 8 s, de preferência até
+   6,5 s. Na revisão, é o item A11 do checklist (`revisao.md`): reprova (R).
+
 ## Hook: cortar, nunca acelerar
 - Ação importante (abrir o pote, despejar, enrolar a nota, mão alisando o tapete) fica em **1,0x** e
   é encurtada **só com corte**. Acelerar só deslocamento (ida até a picape), no máximo 1,2x.

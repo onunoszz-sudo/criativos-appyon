@@ -47,3 +47,5 @@ dúvida vai para o David.
 14. **Duas revisões** (`revisar.py` + robô revisor) antes de qualquer vídeo ir para a fila.
 15. **Música Interstellar** em todo vídeo a −11 dB, fundo ~−26 LUFS; ruído de carro rebaixado antes de
     montar.
+16. **Pré-hook com pessoa, pote e ação à vista** (agachar, abrir o pote, despejar em 1 a 1,5 s, deixar o
+    pote no chão). Nunca canela caindo do nada: um hook assim fez ~1,3 mil views.

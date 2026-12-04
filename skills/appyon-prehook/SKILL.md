@@ -69,7 +69,8 @@ Exemplo aprovado para replicar: `receitas/exemplo-liam-aquecimento-1.json`.
    integrado perto de -20 (Oliver: -20,5).
 5. **Revisão de bug de IA (o Pedro faz em todo vídeo, faça antes dele):** folha a 6-8 quadros por
    segundo do pre-hook. Reprovam: despejo sem o tapete levantado ou tapete "aparecendo do nada",
-   canela por cima do tapete, alguém atravessando a porta, mão deformada. Troque pelo mesmo momento de
+   canela por cima do tapete, alguém atravessando a porta, mão deformada, **canela caindo sem o avatar e
+   o pote à vista** (regra de 04/12: agachar, abrir o pote, despejar em até 1,5 s e deixar o pote no chão). Troque pelo mesmo momento de
    outro take ou gere de novo. Voz que muda num take: costuma vir com fundo de áudio diferente dos
    outros (sem o ruído de carro); gere 2 e fique com o de fundo igual.
 
